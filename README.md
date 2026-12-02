@@ -4,6 +4,8 @@
 
 A machine-learning system that recommends relevant security controls for operational evidence such as logs, configuration changes and tickets, supporting human cybersecurity auditors.
 
+![Research results: top-1 accuracy 86.6%, set F1 80.7%, recall@3 94.2%](assets/research-results.svg)
+
 | Reported held-out test metric | Result |
 | --- | ---: |
 | Top-1 accuracy | 86.6% |
@@ -11,6 +13,12 @@ A machine-learning system that recommends relevant security controls for operati
 | Recall@3 | 94.2% |
 
 These are project-reported results, not an independent reproduction. Feedback-based fine-tuning targets are not measured test outcomes.
+
+**Quick navigation:** [Setup](#quickstart) · [Notebook workflow](#notebook-workflow) · [Performance](#performance-metrics) · [Continuous learning](#continuous-learning-workflow)
+
+### Why this matters
+
+Auditors must connect diverse technical evidence to security control requirements. This project explores how lexical and semantic retrieval, calibrated reranking and human feedback can make that process more consistent and efficient. It recommends controls for review rather than deciding compliance automatically.
 
 ### How it works
 
