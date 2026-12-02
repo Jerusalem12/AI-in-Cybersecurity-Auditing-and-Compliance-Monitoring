@@ -1,4 +1,35 @@
-# AI in Cybersecurity: Auditing and Compliance Monitoring
+# AI Security Compliance Recommender
+
+**Research project · Python · NLP · NIST SP 800-53 Rev. 5**
+
+A machine-learning system that recommends relevant security controls for operational evidence such as logs, configuration changes and tickets, supporting human cybersecurity auditors.
+
+| Reported held-out test metric | Result |
+| --- | ---: |
+| Top-1 accuracy | 86.6% |
+| Set F1 | 80.7% |
+| Recall@3 | 94.2% |
+
+These are project-reported results, not an independent reproduction. Feedback-based fine-tuning targets are not measured test outcomes.
+
+### How it works
+
+```mermaid
+flowchart LR
+ A[Operational evidence] --> B[Hybrid retrieval]
+ B --> C[Cross-encoder reranking]
+ C --> D[Calibrated scores]
+ D --> E[Auto-K control selection]
+ E --> F[Auditor review]
+```
+
+**Explore:** [Notebooks](notebooks/) · [Dependencies](requirements.txt) · [Evaluation](eval/) · [License](LICENSE)
+
+This is a research decision-support tool, not an automated certification of compliance. Human review remains necessary.
+
+---
+
+## Detailed technical documentation
 
 ### Project context
 
